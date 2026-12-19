@@ -1,0 +1,75 @@
+{
+  "item": {
+    "id": "cc.bot.countdownday",
+    "restype": "quick_app",
+    "name": "倒数日",
+    "description": "离下一趟旅行还有几天？从第一次见面到今天，已经过了多久？打开腕上的《倒数日》，一眼就能看到答案。\n\n轻点「＋」，给日子起个名字，滑动选好日期，就能在首页看到还剩多少天，或已经过去多少天。生日和周年纪念日可以设为每年重复，新的一年会自动开始下一轮倒数。《倒数日》为小米手环和红米手表设计了胶囊屏和方屏两种布局，让每个重要日子的天数都清晰好读。卡密地址：bot.kealnb.cc",
+    "preview": [
+      "media/1000127968.png",
+      "media/1000127971.png",
+      "media/1000127972.png"
+    ],
+    "icon": "media/1000127985.png",
+    "cover": "media/1000127987.jpg",
+    "author": [
+      {
+        "name": "bot6",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.2",
+      "file_name": "downloads/倒数日-方屏款.rpk",
+      "versionCode": 3
+    },
+    "xmb10p": {
+      "version": "1.0.2",
+      "file_name": "downloads/倒数日-方屏款.rpk",
+      "versionCode": 3
+    },
+    "xmrw5": {
+      "version": "1.0.2",
+      "file_name": "downloads/倒数日-方屏款.rpk",
+      "versionCode": 3
+    },
+    "xmrw5xring": {
+      "version": "1.0.2",
+      "file_name": "downloads/倒数日-方屏款.rpk",
+      "versionCode": 3
+    },
+    "xmrw6": {
+      "version": "1.0.2",
+      "file_name": "downloads/倒数日-方屏款.rpk",
+      "versionCode": 3
+    },
+    "xmb9": {
+      "version": "1.0.2",
+      "file_name": "downloads/倒数日-胶囊屏款.rpk",
+      "versionCode": 3
+    },
+    "xmb11nfc": {
+      "version": "1.0.2",
+      "file_name": "downloads/倒数日-胶囊屏款.rpk",
+      "versionCode": 3
+    },
+    "xmb11": {
+      "version": "1.0.2",
+      "file_name": "downloads/倒数日-胶囊屏款.rpk",
+      "versionCode": 3
+    },
+    "xmb10nfc": {
+      "version": "1.0.2",
+      "file_name": "downloads/倒数日-胶囊屏款.rpk",
+      "versionCode": 3
+    },
+    "xmb10": {
+      "version": "1.0.2",
+      "file_name": "downloads/倒数日-胶囊屏款.rpk",
+      "versionCode": 3
+    }
+  },
+  "ext": {}
+}
