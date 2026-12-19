@@ -1,16 +1,16 @@
 {
   "item": {
-    "id": "cc.bot.countdownday",
+    "id": "com.lifesim.band9pro",
     "restype": "quick_app",
-    "name": "倒数日",
-    "description": "离下一趟旅行还有几天？从第一次见面到今天，已经过了多久？打开腕上的《倒数日》，一眼就能看到答案。\n\n轻点「＋」，给日子起个名字，滑动选好日期，就能在首页看到还剩多少天，或已经过去多少天。生日和周年纪念日可以设为每年重复，新的一年会自动开始下一轮倒数。《倒数日》为小米手环和红米手表设计了胶囊屏和方屏两种布局，让每个重要日子的天数都清晰好读。卡密地址：bot.kealnb.cc",
+    "name": "人生模拟器",
+    "description": "《人生模拟器》是小米手环上的一款像素生活游戏。你从三岁开始，把 10 点初始属性分给智慧、情商、体质和魅力，再决定今天去哪里、和谁相处。小学时借给同桌的一支铅笔，也许会换来多年后的一封信。长大后，你们可能在小镇重逢，恋爱成家，也可能各自走上不同的路。用三个存档留住重要的日子，看看当初换个选择，后来会怎样。卡网地址：bot.kealnb.cc",
     "preview": [
-      "media/1000127968.png",
-      "media/1000127971.png",
-      "media/1000127972.png"
+      "media/1000127996.png",
+      "media/1000127997.png",
+      "media/1000127995.png"
     ],
-    "icon": "media/1000127985.png",
-    "cover": "media/1000127987.jpg",
+    "icon": "media/1000127991.png",
+    "cover": "media/1000127994.jpg",
     "author": [
       {
         "name": "bot6",
@@ -20,55 +20,55 @@
   },
   "links": [],
   "downloads": {
-    "xmb9p": {
-      "version": "1.0.2",
-      "file_name": "downloads/倒数日-方屏款.rpk",
-      "versionCode": 3
-    },
-    "xmb10p": {
-      "version": "1.0.2",
-      "file_name": "downloads/倒数日-方屏款.rpk",
-      "versionCode": 3
-    },
     "xmrw5": {
-      "version": "1.0.2",
-      "file_name": "downloads/倒数日-方屏款.rpk",
-      "versionCode": 3
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环9Pro.release.rpk",
+      "versionCode": 1
     },
     "xmrw5xring": {
-      "version": "1.0.2",
-      "file_name": "downloads/倒数日-方屏款.rpk",
-      "versionCode": 3
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环9Pro.release.rpk",
+      "versionCode": 1
     },
     "xmrw6": {
-      "version": "1.0.2",
-      "file_name": "downloads/倒数日-方屏款.rpk",
-      "versionCode": 3
-    },
-    "xmb9": {
-      "version": "1.0.2",
-      "file_name": "downloads/倒数日-胶囊屏款.rpk",
-      "versionCode": 3
-    },
-    "xmb11nfc": {
-      "version": "1.0.2",
-      "file_name": "downloads/倒数日-胶囊屏款.rpk",
-      "versionCode": 3
-    },
-    "xmb11": {
-      "version": "1.0.2",
-      "file_name": "downloads/倒数日-胶囊屏款.rpk",
-      "versionCode": 3
-    },
-    "xmb10nfc": {
-      "version": "1.0.2",
-      "file_name": "downloads/倒数日-胶囊屏款.rpk",
-      "versionCode": 3
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环9Pro.release.rpk",
+      "versionCode": 1
     },
     "xmb10": {
-      "version": "1.0.2",
-      "file_name": "downloads/倒数日-胶囊屏款.rpk",
-      "versionCode": 3
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环11.release.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环11.release.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环9Pro.release.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环11.release.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环11.release.rpk",
+      "versionCode": 1
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环11.release.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环9Pro.release.rpk",
+      "versionCode": 1
     }
   },
   "ext": {}
