@@ -1,16 +1,16 @@
 {
   "item": {
-    "id": "com.bot.turtlesoup.finale",
+    "id": "com.lifesim.band9pro",
     "restype": "quick_app",
-    "name": "海龟汤三部曲之终曲",
-    "description": "海龟汤三部曲之终曲\n\n一段看似平常的故事，往往藏着最不寻常的真相。读完汤面，寻找线索，逐步拼出故事背后的答案。\n\n趣味、悬疑、诡异、超恐怖四种模式，共 4000 道海龟汤。卡在关键处时，点击提示逐条揭开线索；想先留下悬念，也可以继续下一碗，之后再回来推理。\n\n专为手环小屏设计，支持胶囊屏与方屏布局。碎片时间来一局，看看你能否在真相揭晓前，猜中最后的反转。自愿付费⬇️bot.kealnb.cc                                                                 与前两代不同，比前两代更好玩也更优质",
+    "name": "人生模拟器",
+    "description": "《人生模拟器》是小米手环上的一款像素生活游戏。你从三岁开始，把 10 点初始属性分给智慧、情商、体质和魅力，再决定今天去哪里、和谁相处。小学时借给同桌的一支铅笔，也许会换来多年后的一封信。长大后，你们可能在小镇重逢，恋爱成家，也可能各自走上不同的路。用三个存档留住重要的日子，看看当初换个选择，后来会怎样。卡网地址：bot.kealnb.cc",
     "preview": [
-      "media/1000128046.jpg",
-      "media/1000128048.jpg",
-      "media/1000128047.jpg"
+      "media/1000127996.png",
+      "media/1000127997.png",
+      "media/1000127995.png"
     ],
-    "icon": "media/1000128033.png",
-    "cover": "media/1000128045.jpg",
+    "icon": "media/1000127991.png",
+    "cover": "media/1000128074.jpg",
     "author": [
       {
         "name": "bot6",
@@ -21,44 +21,54 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "1.1.0",
-      "file_name": "downloads/海龟汤三部曲之终曲-方屏款.release.rpk",
-      "versionCode": 5
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环9Pro.release.rpk",
+      "versionCode": 1
     },
     "xmrw5xring": {
-      "version": "1.1.0",
-      "file_name": "downloads/海龟汤三部曲之终曲-方屏款.release.rpk",
-      "versionCode": 5
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环9Pro.release.rpk",
+      "versionCode": 1
     },
     "xmrw6": {
-      "version": "1.1.0",
-      "file_name": "downloads/海龟汤三部曲之终曲-方屏款.release.rpk",
-      "versionCode": 5
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环9Pro.release.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环11.release.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环11.release.rpk",
+      "versionCode": 1
     },
     "xmb10p": {
-      "version": "1.1.0",
-      "file_name": "downloads/海龟汤三部曲之终曲-方屏款.release.rpk",
-      "versionCode": 5
-    },
-    "xmb11nfc": {
-      "version": "1.1.4",
-      "file_name": "downloads/海龟汤三部曲之终曲-胶囊款.release.rpk",
-      "versionCode": 9
-    },
-    "xmb9": {
-      "version": "1.1.4",
-      "file_name": "downloads/海龟汤三部曲之终曲-胶囊款.release.rpk",
-      "versionCode": 9
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环9Pro.release.rpk",
+      "versionCode": 1
     },
     "xmb11": {
-      "version": "1.1.4",
-      "file_name": "downloads/海龟汤三部曲之终曲-胶囊款.release.rpk",
-      "versionCode": 9
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环11.release.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环11.release.rpk",
+      "versionCode": 1
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环11.release.rpk",
+      "versionCode": 1
     },
     "xmb9p": {
-      "version": "1.1.0",
-      "file_name": "downloads/海龟汤三部曲之终曲-方屏款.release.rpk",
-      "versionCode": 5
+      "version": "1.0.0",
+      "file_name": "downloads/人生模拟器-小米手环9Pro.release.rpk",
+      "versionCode": 1
     }
   },
   "ext": {}
